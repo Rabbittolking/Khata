@@ -1,0 +1,5 @@
+export const INTERSTITIAL_ID =
+  "ca-app-pub-3113275088766608/4107067867";
+
+export const REWARDED_ID =
+  "ca-app-pub-3113275088766608/5021570775";
